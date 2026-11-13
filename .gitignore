@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.vercel/
+
+# original uncompressed exports (too big for GitHub) - the site uses assets/showreel/showreel.mp4
+assets/Showcase/
+assets/matchboxes/
+assets/video edits/
+
+# working files for the portfolio (not part of the website)
+assets/Typefolio/
