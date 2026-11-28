@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ashfaque Salahudeen | Portfolio</title>
+  <meta name="description" content="Portfolio of Ashfaque Salahudeen — branding, type, architecture, print, illustration, motion, communication, art direction, video and photography.">
+  <meta name="theme-color" content="#1f56c4">
+  <meta property="og:title" content="Ashfaque Salahudeen | Portfolio">
+  <meta property="og:description" content="Driven by curiosity, loaded with ideas.">
+  <link rel="preload" as="image" href="assets/hero/scene-1x.webp" imagesrcset="assets/hero/scene-1x.webp 1440w, assets/hero/scene-2x.webp 2880w" imagesizes="100vw">
+  <link rel="preload" as="image" href="assets/intro/shutter-en.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/intro/banner.webp" media="(min-width:701px)">
+  <link rel="preload" as="script" href="js/intro.js">
+  <link rel="preload" as="script" href="js/sfx.js">
+  <link rel="preload" as="script" href="js/main.js">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    /* opening shutter plays on the first visit of a browser session (add ?intro to the address to replay it) */
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (!sessionStorage.getItem('introSeen') || /[?&]intro\b/.test(location.search))) document.documentElement.classList.add('intro-on');
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+</head>
+<body>
+
+  <!-- ============ OPENING SHUTTER (first visit) ============ -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__shutter" id="introShutter">
+      <div class="intro__frames">
+        <picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/shutter-m-en.webp"><img class="is-on" src="assets/intro/shutter-en.webp" alt=""></picture>
+        <picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/shutter-m-hi.webp"><img src="assets/intro/shutter-hi.webp" alt=""></picture>
+        <picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/shutter-m-ml.webp"><img src="assets/intro/shutter-ml.webp" alt=""></picture>
+        <picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/shutter-m-ta.webp"><img src="assets/intro/shutter-ta.webp" alt=""></picture>
+        <picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/shutter-m-ur.webp"><img src="assets/intro/shutter-ur.webp" alt=""></picture>
+      </div>
+    </div>
+    <div class="intro__banner" id="introBanner"><picture><source media="(max-width:700px) and (max-aspect-ratio:4/5), (hover:none) and (pointer:coarse) and (max-aspect-ratio:4/5)" srcset="assets/intro/banner-m.webp"><img src="assets/intro/banner.webp" alt=""></picture></div>
+  </div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ DASHBOARD NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__canvas">
+      <img class="nav__bg" src="assets/nav/bar-bg.webp" alt="" decoding="async">
+      <div class="fringe" aria-hidden="true"></div>
+      <!-- fringe + tassels hanging from the bar: their tops stay fixed and the lower part swings when the cursor / a finger runs through them -->
+      <span class="tassel" style="--x:3" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:144" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:285" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:426" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:567" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:708" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:849" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:990" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1131" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1272" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1413" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+
+      <a class="nav__item cv" href="assets/CV_Ashfaque_Salahudeen.pdf" target="_blank" rel="noopener" style="--x:28;--y:9;--w:196" aria-label="CV box — open my CV">
+        <img class="cv__closed" src="assets/nav/cv-closed.webp" alt="" decoding="async">
+        <img fetchpriority="low" class="cv__open" src="assets/nav/cv-open.webp" alt="" decoding="async">
+        <img fetchpriority="low" class="cv__pressed" src="assets/nav/cv-pressed.webp" alt="" decoding="async">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span></button>
+
+      <nav class="nav__links" id="navlinks" aria-label="Primary">
+        <a class="nav__item btn" href="about.html"    style="--x:275;--y:19;--w:140"><img src="assets/nav/about.webp"    alt="About me"><img fetchpriority="low" class="h" src="assets/nav/about-hover.webp"    alt=""><img fetchpriority="low" class="p" src="assets/nav/about-pressed.webp"    alt=""></a>
+        <a class="nav__item btn" href="index.html#projects-board" style="--x:466;--y:19;--w:140"><img src="assets/nav/projects.webp" alt="Projects"><img fetchpriority="low" class="h" src="assets/nav/projects-hover.webp" alt=""><img fetchpriority="low" class="p" src="assets/nav/projects-pressed.webp" alt=""></a>
+        <a class="nav__item btn" href="studio.html"  style="--x:836;--y:19;--w:140"><img src="assets/nav/studio.webp"   alt="My studio"><img fetchpriority="low" class="h" src="assets/nav/studio-hover.webp"   alt=""><img fetchpriority="low" class="p" src="assets/nav/studio-pressed.webp"   alt=""></a>
+        <a class="nav__item btn" href="index.html#contact" style="--x:1026;--y:19;--w:140"><img src="assets/nav/contact.webp"  alt="Contact"><img fetchpriority="low" class="h" src="assets/nav/contact-hover.webp"  alt=""><img fetchpriority="low" class="p" src="assets/nav/contact-pressed.webp"  alt=""></a>
+      </nav>
+
+      <img class="nav__item nimbu" src="assets/nav/nimbu-2.webp" alt="" style="--x:614;--y:-10;--w:65" aria-hidden="true">
+      <img class="nav__item nimbu" src="assets/nav/nimbu-1.webp" alt="" style="--x:761;--y:-10;--w:65" aria-hidden="true">
+
+      <a class="nav__item tv" href="index.html#top" style="--x:676;--y:1;--w:88" aria-label="Home">
+        <img src="assets/nav/tv.webp" alt=""><img fetchpriority="low" class="h" src="assets/nav/tv-hover.webp" alt=""><img fetchpriority="low" class="p" src="assets/nav/tv-pressed.webp" alt="">
+      </a>
+
+      <div class="nav__item mirror" style="--x:1186;--y:1;--w:233" tabindex="0" role="img" aria-label="You don't need this, you look amazing!">
+        <img src="assets/nav/mirror.webp" alt="">
+        <img class="mirror__text" src="assets/nav/mirror-text.webp" alt="">
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ LANDING / HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="sr" id="hero-title">Ashfaque Salahudeen, designer</h1>
+      <p class="sr">Branding, type, architecture, print, illustration, motion, communication, art direction, video, photography.</p>
+
+      <div class="hero__canvas">
+        <!-- sky + sea: one painting cut at the horizon so each half can move on its own (clouds drift, sea ripples) -->
+        <div class="l px sky" style="--x:0;--y:-253;--w:1440;--h:701;--par:120;--zoom:.05;--o:50% 100%"><div class="in"><img src="assets/hero/sky-top.webp" alt="" decoding="async"></div></div>
+        <div class="l px sea" style="--x:0;--y:448;--w:1440;--h:383;--par:120;--zoom:.05;--o:50% 0%"><div class="in"><img src="assets/hero/sea.webp" alt="" decoding="async"></div></div>
+        <div class="l px haze"  style="--zoom:.05;--x:0;--y:330;--w:1440;--h:260;--par:100"><div class="in"></div></div>
+
+        <div class="l px boat boat--l" style="--dx:-260;--zoom:.12;--o:50% 100%;--x:64;--y:315;--w:522;--h:232;--par:90;--fx:-140">
+          <div class="in"><img src="assets/hero/boat.webp" alt="" decoding="async"></div>
+        </div>
+        <div class="l px boat boat--r" style="--dx:200;--zoom:.12;--o:50% 100%;--x:858;--y:315;--w:518;--h:222;--par:90;--fx:140">
+          <!-- prefers assets/hero/boat-1.webp if you add it; otherwise mirrors the first boat -->
+          <div class="in"><img class="flip" src="assets/hero/boat-1.webp" alt="" decoding="async" onerror="this.onerror=null;this.src='assets/hero/boat.webp';this.classList.add('mirrored')"></div>
+        </div>
+
+        <div class="l px arc" style="--zoom:.04;--o:50% 100%;--x:243;--y:160;--w:955;--h:479;--par:70">
+          <div class="in"><img src="assets/hero/arc.webp" alt="" decoding="async"></div>
+        </div>
+        <!-- skills ring: centred on the arch (centre 720.5, 638.5) with the letters on the middle of the band,
+             rotating slowly; masked by the arch so it only shows inside the band -->
+        <div class="l px arcmask" style="--zoom:.04;--o:50% 100%;--x:243;--y:160;--w:955;--h:479;--par:70" aria-hidden="true">
+          <div class="in">
+            <img class="ring" src="assets/hero/ring.webp" alt="" decoding="async" style="--rx:29.4;--ry:30.4;--rw:896.2">
+          </div>
+        </div>
+
+        <div class="l px scene" style="--zoom:.09;--o:50% 85%;--x:0;--y:140;--w:1440;--h:726;--par:28">
+          <div class="in">
+            <img src="assets/hero/scene-1x.webp"
+                 srcset="assets/hero/scene-1x.webp 1440w, assets/hero/scene-2x.webp 2880w"
+                 sizes="(max-width: 900px) 1000px, 100vw"
+                 alt="Ashfaque sitting on the bonnet of a hand-painted Indian truck, with palms, a banner reading “I design like I mean it” and a signpost pointing to Lakshadweep, Kerala, Bhopal, Guwahati and Next?"
+                 fetchpriority="high" decoding="async" id="scene-img">
+          </div>
+        </div>
+
+        <!-- palms are cut out of the scene so they can sway on their own (pivot = trunk base) -->
+        <div class="l px palm palm--l" style="--x:15;--y:140;--w:297;--h:392;--ox:705;--oy:617;--par:28;--zoom:.09" aria-hidden="true"><div class="in"><img src="assets/hero/palm-l.webp" alt="" decoding="async"></div></div>
+        <div class="l px palm palm--r" style="--x:1128;--y:140;--w:297;--h:374;--ox:-408;--oy:617;--par:28;--zoom:.09" aria-hidden="true"><div class="in"><img src="assets/hero/palm-r.webp" alt="" decoding="async"></div></div>
+
+        <div class="l px grass" style="--x:0;--y:598;--w:1440;--h:268;--par:-14">
+          <div class="in"><img class="g-top" src="assets/hero/grass-top.webp" alt="" decoding="async"><img class="g-base" src="assets/hero/grass-base.webp" alt="" decoding="async"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUMPER DIVIDER ============ -->
+    <div class="bumper" role="separator">
+      <img src="assets/hero/bumper.webp" alt="Driven by curiosity, loaded with ideas" decoding="async" loading="lazy">
+    </div>
+
+    <div class="journey">
+    <!-- ============ SHOWREEL (cab interior + TV) ============ -->
+    <section class="sec showreel" id="showreel" aria-label="Showreel">
+      <div class="stage">
+        <img class="showreel__bg" src="assets/showreel/showreel.webp" alt="Inside a hand-painted truck cab with a retro TV and the word SHOWREEL on the windscreen" width="1440" height="1110" loading="lazy" decoding="async">
+        <img class="faith" src="assets/showreel/interfaith.webp" alt="" width="528" height="352" loading="lazy" decoding="async">
+        <!-- the reel plays right inside the TV; the file only loads on the first click -->
+        <div class="tvbox" id="tvbox">
+          <img class="tvbox__idle" src="assets/showreel/tv-screensaver.gif" alt="" loading="lazy" decoding="async">
+          <video class="tvbox__video" id="tvVideo" data-src="assets/showreel/showreel.mp4" poster="assets/showreel/showreel-poster.jpg" preload="none" playsinline></video>
+          <button class="tvbox__hit" id="tvHit" type="button" aria-label="Play showreel"><span class="tvbox__icon"></span></button>
+          <div class="tvbox__ctrls">
+            <button class="tvbox__btn" id="tvMute" type="button" aria-label="Mute">
+              <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" fill="currentColor"/></svg>
+              <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>
+            </button>
+            <button class="tvbox__btn" id="tvFs" type="button" aria-label="Watch fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v2H5v5H3V3zm11 0h7v7h-2V5h-5V3zM3 14h2v5h5v2H3v-7zm16 0h2v7h-7v-2h5v-5z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+        <button class="horn" type="button" id="horn" aria-label="Honk the horn"></button>
+        <button class="stereo" type="button" id="stereo" aria-label="Open 333.3 Faque FM player" style="--x:681;--y:797;--w:97;--h:73"></button>
+        <audio id="stereoAudio" src="assets/showreel/faque-fm.mp3" preload="none"></audio>
+      </div>
+    </section>
+
+    <!-- ============ STEREO / MP3 PLAYER (opens from the dashboard screen) ============ -->
+    <div class="stereoPlayer" id="stereoPlayer" hidden>
+      <div class="stereoPlayer__panel is-state1" id="stereoPanel">
+        <button class="stereoPlayer__x" id="stereoX" type="button" aria-label="Close player">✕</button>
+        <div class="stereoPlayer__lcd">
+          <div class="stereoPlayer__art" aria-hidden="true">🎵</div>
+          <div class="stereoPlayer__meta">
+            <p class="stereoPlayer__title" id="stereoTitle">333.3 Faque FM</p>
+            <p class="stereoPlayer__artist" id="stereoArtist">FM STATION</p>
+          </div>
+          <div class="stereoPlayer__eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <input class="stereoPlayer__seek" id="stereoSeek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
+          <span class="stereoPlayer__cur" id="stereoCur">0:00</span>
+          <span class="stereoPlayer__dur" id="stereoDur">0:00</span>
+          <span class="stereoPlayer__volIcon" aria-hidden="true">🔊</span>
+          <input class="stereoPlayer__vol" id="stereoVol" type="range" min="0" max="100" value="70" aria-label="Volume">
+        </div>
+        <button class="stereoPlayer__btn stereoPlayer__prev" id="stereoPrev" type="button" aria-label="Previous track"></button>
+        <button class="stereoPlayer__btn stereoPlayer__play" id="stereoPlayPause" type="button" aria-label="Play or pause"></button>
+        <button class="stereoPlayer__btn stereoPlayer__next" id="stereoNext" type="button" aria-label="Next track"></button>
+        <button class="stereoPlayer__foot stereoPlayer__playlist" id="stereoPlaylistBtn" type="button">Listen to playlist</button>
+        <button class="stereoPlayer__foot stereoPlayer__minimize" id="stereoMinBtn" type="button" hidden>Minimize</button>
+        <button class="stereoPlayer__foot stereoPlayer__back" id="stereoBackBtn" type="button">Go back</button>
+      </div>
+      <div class="stereoMin" id="stereoMini" hidden aria-label="333.3 Faque FM — minimized player">
+        <button class="stereoMin__max" id="stereoMinMax" type="button" aria-label="Expand player">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6.4l4.3 4.3-1.4 1.4L5 7.4V10H3V4h1zm16 16h-6v-2h3.6l-4.3-4.3 1.4-1.4L19 16.6V14h2v6h-1z" fill="currentColor"/></svg>
+        </button>
+        <button class="stereoMin__prev" id="stereoMinPrev" type="button" aria-label="Previous track"></button>
+        <button class="stereoMin__play" id="stereoMinPlay" type="button" aria-label="Play or pause"></button>
+        <button class="stereoMin__next" id="stereoMinNext" type="button" aria-label="Next track"></button>
+        <button class="stereoMin__close" id="stereoMinClose" type="button" aria-label="Close player"></button>
+        <button class="stereoMin__ring" id="stereoMinRing" type="button" aria-label="Expand player"></button>
+      </div>
+    </div>
+    <div id="ytPlayerTarget" style="position:fixed; left:-9999px; top:-9999px; width:2px; height:2px; overflow:hidden; pointer-events:none;"></div>
+
+    <!-- ============ CLOUDS + ROAD + PROJECTS TRUCK ============ -->
+    <section class="sec drive" id="projects" aria-label="Projects">
+      <div class="stage">
+        <div class="clouds" aria-hidden="true"><img src="assets/showreel/clouds-long.webp" alt="" width="5799" height="902" loading="lazy" decoding="async"></div>
+        <p class="clouds__txt">I could tell you what I do, <br>but I’d rather let my work do the talking!</p>
+        <div class="road" aria-hidden="true"></div>
+        <span class="board-anchor" id="projects-board" aria-hidden="true"></span>
+        <div class="truck" style="--x:215;--y:530;--w:1022;--h:2633">
+          <img class="truck__body" src="assets/projects/truck.webp" alt="Top view of the truck bed. Sign reads Projects." width="1303" height="3359" loading="lazy" decoding="async">
+          <a class="crate" href="naddusfriedchicken.html" style="--x:196.5;--y:799.5;--w:641" aria-label="Naddus Fried Chicken — brand identity">
+            <img src="assets/projects/box1-normal.webp" alt="" loading="lazy" decoding="async"><img fetchpriority="low" class="h" src="assets/projects/box1-hover.webp" alt="" loading="lazy" decoding="async">
+          </a>
+          <a class="crate" href="kaladhara.html" style="--x:171.5;--y:1293.5;--w:689" aria-label="Kala Dhara Cultural Centre, Kerala">
+            <img src="assets/projects/box2-normal.webp" alt="" loading="lazy" decoding="async"><img fetchpriority="low" class="h" src="assets/projects/box2-hover.webp" alt="" loading="lazy" decoding="async">
+          </a>
+          <a class="crate" href="visualmedia.html" style="--x:198.5;--y:1711.5;--w:636" aria-label="Visual media — selected works">
+            <img src="assets/projects/box4-normal.webp" alt="" loading="lazy" decoding="async"><img fetchpriority="low" class="h" src="assets/projects/box4-hover.webp" alt="" loading="lazy" decoding="async">
+          </a>
+          <a class="crate" href="https://www.behance.net/gallery/258227421/LogosTypeMarks-2023-2026" target="_blank" rel="noopener" style="--x:211;--y:2184.5;--w:275" aria-label="Logofolio">
+            <img src="assets/projects/logofolio-normal.webp" alt="" loading="lazy" decoding="async"><img fetchpriority="low" class="h" src="assets/projects/logofolio-hover.webp" alt="" loading="lazy" decoding="async">
+          </a>
+          <a class="crate" href="https://www.behance.net/ashfaqusalahud" target="_blank" rel="noopener" style="--x:528;--y:2146.5;--w:296" aria-label="More projects on Behance">
+            <img src="assets/projects/more-normal.webp" alt="" loading="lazy" decoding="async"><img fetchpriority="low" class="h" src="assets/projects/more-hover.webp" alt="" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BARRICADE over the road / footer seam ============ -->
+    <div class="barri" aria-hidden="true"><img src="assets/stop/barricade.webp" alt="" width="2147" height="232" loading="lazy" decoding="async"></div>
+
+    <!-- ============ FOOTER / CONTACT ============ -->
+    <footer class="sec foot" id="contact" aria-label="Contact">
+      <img fetchpriority="low" class="foot__bg" src="assets/footer/bg.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+      <div class="stage">
+        <div class="foot__truck" style="--x:216;--y:103;--w:1007;--h:672">
+          <img fetchpriority="low" src="assets/footer/truck-back.webp" alt="Back of the truck: “Dekho magar pyaar se — HIRE PLEASE OK”, with contact details" width="1536" height="1024" loading="lazy" decoding="async">
+          <a class="fi" href="https://www.instagram.com/faque.it/" target="_blank" rel="noopener" style="--x:449.7;--y:354;--w:29.8" aria-label="Instagram"><img fetchpriority="low" src="assets/footer/insta.webp" alt=""><img fetchpriority="low" class="h" src="assets/footer/insta-hover.webp" alt=""></a>
+          <a class="fi" href="https://www.behance.net/ashfaqusalahud" target="_blank" rel="noopener" style="--x:488.8;--y:354;--w:30.9" aria-label="Behance"><img fetchpriority="low" src="assets/footer/behance.webp" alt=""><img fetchpriority="low" class="h" src="assets/footer/behance-hover.webp" alt=""></a>
+          <a class="fi" href="https://www.linkedin.com/in/ashfaquesalahudeen" target="_blank" rel="noopener" style="--x:529;--y:354;--w:29.8" aria-label="LinkedIn"><img fetchpriority="low" src="assets/footer/linkedin.webp" alt=""><img fetchpriority="low" class="h" src="assets/footer/linkedin-hover.webp" alt=""></a>
+          <button class="fc" type="button" data-copy="9496625822" data-tel="+919496625822" data-done="Number copied" style="--x:110.14;--y:347.47;--w:237.98;--h:39.99;--tl:4.132%;--tt:14.754%;--tw:91.736%;--th:72.131%;--z:1.07" aria-label="Copy phone number 9496625822"><img class="fc__plate" src="assets/footer/plate-phone.webp" alt="" loading="lazy" decoding="async"><img class="fc__txt" src="assets/footer/plate-phone-text.webp" alt="" loading="lazy" decoding="async"></button>
+          <button class="fc" type="button" data-copy="ashfaquesalahudeen333@gmail.com" data-done="Email copied" style="--x:664.78;--y:347.47;--w:231.43;--h:39.99;--tl:4.249%;--tt:14.754%;--tw:92.068%;--th:72.131%;--z:1.04" aria-label="Copy email address ashfaquesalahudeen333@gmail.com"><img class="fc__plate" src="assets/footer/plate-email.webp" alt="" loading="lazy" decoding="async"><img class="fc__txt" src="assets/footer/plate-email-text.webp" alt="" loading="lazy" decoding="async"></button>
+          <a class="fi" href="mailto:ashfaquesalahudeen333@gmail.com" style="--x:407.5;--y:419.9;--w:192.4" aria-label="Email me"><img fetchpriority="low" src="assets/footer/email.webp" alt=""><img fetchpriority="low" class="h" src="assets/footer/email-hover.webp" alt=""></a>
+          <a class="fs" href="about.html" style="--x:110;--y:424;--w:165" aria-label="About me"><img fetchpriority="low" src="assets/footer/sign-about.webp" alt=""></a>
+          <a class="fs" href="studio.html" style="--x:727;--y:424;--w:176;--hh:64" aria-label="My studio"><img fetchpriority="low" src="assets/footer/sign-studio.webp" alt=""></a>
+          <a class="fi" href="#top" style="--x:433.2;--y:500.1;--w:142" aria-label="Back to top"><img fetchpriority="low" src="assets/footer/top.webp" alt=""><img fetchpriority="low" class="h" src="assets/footer/top-hover.webp" alt=""></a>
+        </div>
+      </div>
+    </footer>
+    <div class="endbar" aria-label="End of page">
+  <img fetchpriority="low" class="endbar__shade" src="assets/end/shade.webp" alt="" aria-hidden="true" width="2880" height="78">
+  <img fetchpriority="low" class="endbar__l" src="assets/end/made-with-intent-love.webp" alt="Made with Intent and Love." width="418" height="24">
+  <img fetchpriority="low" class="endbar__c" src="assets/end/end-of-scroll.webp" alt="End of scroll" width="294" height="23">
+  <span class="endbar__r"><img fetchpriority="low" src="assets/end/copy.webp" alt="©" width="29" height="27"><img fetchpriority="low" src="assets/end/year.webp" alt="2026" width="75" height="19"><img fetchpriority="low" src="assets/end/name.webp" alt="Ashfaque Salahudeen" width="337" height="24"></span>
+</div>
+    </div>
+      </main>
+
+  <script src="js/sfx.js" defer></script>
+  <script src="js/intro.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
