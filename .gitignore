@@ -10,3 +10,7 @@ assets/video edits/
 
 # working files for the portfolio (not part of the website)
 assets/Typefolio/
+
+# Behance sheets and other exports (kept on this computer, not part of the website)
+behance-*/
+Claude outputs/

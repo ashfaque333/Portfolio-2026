@@ -108,7 +108,7 @@
   // a sideways trackpad gesture or a sideways swipe over a pinned row moves it as well (by scrolling the page)
   const rowAt = y => rows.find(r => { if (!r.on) return false; const b = r.hz.getBoundingClientRect(); return b.top <= navH() + 2 && b.bottom >= innerHeight - 2 && y >= b.top; });
   addEventListener('wheel', e => {
-    if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || !rowAt(e.clientY)) return;
+    if (root.classList.contains('ths-lock') || Math.abs(e.deltaX) <= Math.abs(e.deltaY) || !rowAt(e.clientY)) return;
     e.preventDefault(); scrollBy(0, e.deltaX * (e.deltaMode === 1 ? 32 : 1));
   }, { passive: false });
   let tx = 0, ty = 0, tRow = null, tAxis = '';
@@ -207,7 +207,7 @@
       raf = pos !== target ? requestAnimationFrame(tick) : 0;
     };
     addEventListener('wheel', e => {
-      if (e.defaultPrevented || e.ctrlKey || !$('#lb').hidden) return;
+      if (e.defaultPrevented || e.ctrlKey || !$('#lb').hidden || root.classList.contains('ths-lock')) return;
       if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
       e.preventDefault();
       if (!raf) { pos = mid = target = scrollY; last = 0; }
@@ -300,4 +300,15 @@
     if (!lb.hidden && (e.target === lb || e.target.closest('.lb__x') || e.target === lbImg)) close();
   });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) close(); });
+
+  /* ---------- original thesis sheets: open in a tab over the page ---------- */
+  const ths = $('#ths'), thsBtn = $('#thsOpen');
+  if (ths && thsBtn && ths.showModal) {
+    const sc = $('.ths__sc', ths), prog = $('.ths__prog', ths);
+    const shut = () => { ths.classList.remove('on'); setTimeout(() => { if (ths.open) ths.close(); root.classList.remove('ths-lock'); }, reduce ? 0 : 380); };
+    thsBtn.addEventListener('click', e => { e.preventDefault(); sc.scrollTop = 0; prog.style.setProperty('--pg', 0); ths.showModal(); root.classList.add('ths-lock'); requestAnimationFrame(() => requestAnimationFrame(() => ths.classList.add('on'))); });
+    ths.addEventListener('click', e => { if (e.target === ths || e.target.closest('[data-ths-close]')) shut(); });
+    ths.addEventListener('cancel', e => { e.preventDefault(); shut(); });
+    sc.addEventListener('scroll', () => { const m = sc.scrollHeight - sc.clientHeight; prog.style.setProperty('--pg', m > 0 ? sc.scrollTop / m : 0); }, { passive: true });
+  }
 })();

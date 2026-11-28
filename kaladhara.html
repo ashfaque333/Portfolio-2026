@@ -568,7 +568,7 @@
     <div class="curtain__cta rv">
       <a class="btn btn--solid" href="index.html#projects-board">← All Projects</a>
       <a class="btn" href="#top" id="toTop">Back to Top ↑</a>
-      <a class="btn" href="https://www.behance.net/gallery/255042617/Kala-Dhara-Cultural-Centre-Kerala" target="_blank" rel="noopener">Original Thesis Sheets ↗</a>
+      <a class="btn" href="https://www.behance.net/gallery/255042617/Kala-Dhara-Cultural-Centre-Kerala" id="thsOpen" aria-haspopup="dialog">Original Thesis Sheets ↗</a>
     </div>
   </div>
 </section>
@@ -584,6 +584,21 @@
 
 <div class="lb" id="lb" hidden><button class="lb__x" aria-label="Close">×</button><img alt=""></div>
 
+
+<!-- ============ original thesis sheets: a tab over the page ============ -->
+<dialog class="ths" id="ths" aria-label="Original thesis sheets">
+  <div class="ths__panel">
+    <div class="ths__sc">
+      <header class="ths__head"><h2 class="ths__t">Thesis Sheets</h2></header>
+      <figure class="ths__s"><img src="assets/projects/kaladhara/sheets/00.webp" alt="Thesis sheet 1" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/01.webp" alt="Thesis sheet 2" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/02.webp" alt="Thesis sheet 3" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/03.webp" alt="Thesis sheet 4" loading="lazy" decoding="async" width="2400" height="1698"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/04.webp" alt="Thesis sheet 5" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/05.webp" alt="Thesis sheet 6" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/06.webp" alt="Thesis sheet 7" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/07.webp" alt="Thesis sheet 8" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/08.webp" alt="Thesis sheet 9" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/09.webp" alt="Thesis sheet 10" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/10.webp" alt="Thesis sheet 11" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/11.webp" alt="Thesis sheet 12" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/12.webp" alt="Thesis sheet 13" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/13.webp" alt="Thesis sheet 14" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/14.webp" alt="Thesis sheet 15" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/15.webp" alt="Thesis sheet 16" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/16.webp" alt="Thesis sheet 17" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/17.webp" alt="Thesis sheet 18" loading="lazy" decoding="async" width="2400" height="1695"></figure><figure class="ths__s"><img src="assets/projects/kaladhara/sheets/18.webp" alt="Thesis sheet 19" loading="lazy" decoding="async" width="2400" height="1696"></figure>
+      <p class="ths__sub kicker">The site model</p>
+      <figure class="ths__s"><img src="assets/projects/kaladhara/sheets/20.webp" alt="Site model of Kala Dhara" loading="lazy" decoding="async" width="2400" height="1682"></figure>
+      <p class="ths__end"><button class="btn" type="button" data-ths-close>Close ×</button></p>
+    </div>
+    <div class="ths__prog" aria-hidden="true"><i></i></div>
+    <button class="ths__x" type="button" aria-label="Close" data-ths-close><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+</dialog>
 <script src="js/kaladhara.js" defer></script>
 <script>try{if(sessionStorage.getItem('from')==='all'){var b=document.getElementById('backBtn');if(b)b.href='more.html';document.querySelectorAll('.end a[href="index.html#projects-board"]').forEach(function(a){a.href='more.html'})}}catch(e){}</script>
 </body>
