@@ -65,11 +65,11 @@ figcaption { margin-top: 14px; font-size: 14px; line-height: 1.45; color: var(--
 .dtv:active img { transition: none; }
 @media (hover: hover) {
   .dn:hover .h, .dtv:hover .h { opacity: 1; }
-  .dn:hover > img:not(.h):not(.p), .dtv:hover > img:not(.h):not(.p) { opacity: 0; }
+  .dn:hover > img:not(.h):not(.p) { opacity: 0; }   /* the TV body stays; only its screen fades to HOME */
 }
 .dn:active .p, .dtv:active .p { opacity: 1; }
 .dn:active .h, .dtv:active .h { opacity: 0; }
-.dn:active > img:not(.h):not(.p), .dtv:active > img:not(.h):not(.p) { opacity: 0; }
+.dn:active > img:not(.h):not(.p) { opacity: 0; }
 .dn:focus-visible, .dtv:focus-visible { outline: 2px solid var(--yel); outline-offset: 2px; border-radius: 6px; }
 .dn--icon { display: none; }
 /* tablet and phone: Back, the TV in the middle, previous and next on the right */

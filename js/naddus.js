@@ -12,10 +12,7 @@
   const setVw = () => root.style.setProperty('--vw', root.clientWidth + 'px');
   setVw(); addEventListener('resize', setVw);
 
-  // back goes to the page you came from when it is on this site
-  $('#backBtn').addEventListener('click', e => {
-    try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
-  });
+  // back always goes to the project board on the truck (plain link in the page)
 
   // project tag under the cursor for previous and next
   const tip = $('#tip'), tipK = $('.tip__k', tip), tipT = $('.tip__t', tip), tipS = $('.tip__s', tip);

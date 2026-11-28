@@ -31,10 +31,6 @@
   setVw(); addEventListener('resize', setVw);
 
   /* ---------- dashboard: back + project tooltips ---------- */
-  const back = $('#backBtn');
-  back.addEventListener('click', e => {
-    try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
-  });
   const tip = $('#tip'), tipK = $('.tip__k', tip), tipT = $('.tip__t', tip), tipS = $('.tip__s', tip);
   $$('.dash [data-tip]').forEach(a => {
     a.addEventListener('mouseenter', () => { tipK.textContent = a.dataset.tipK || ''; tipT.textContent = a.dataset.tip; tipS.textContent = a.dataset.tipS || ''; tip.classList.toggle('tip--l', a.getBoundingClientRect().right < innerWidth / 2); tip.classList.add('on'); });

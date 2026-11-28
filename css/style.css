@@ -75,7 +75,8 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
 .tv:active img { transition: none; }
 @media (hover: hover) {
   .btn:hover img.h, .tv:hover img.h { opacity: 1; }
-  .btn:hover > img:not(.h):not(.p), .tv:hover > img:not(.h):not(.p) { opacity: 0; }   /* resting art never shows behind the hover art */
+  .btn:hover > img:not(.h):not(.p) { opacity: 0; }   /* resting art never shows behind the hover art */
+  /* the TV body never fades: the HOME screen fades in on top of it */
 }
 .btn:active img.p, .tv:active img.p { opacity: 1; }
 .btn:active img.h, .tv:active img.h { opacity: 0; }

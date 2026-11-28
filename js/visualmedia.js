@@ -12,10 +12,7 @@
   const setVw = () => root.style.setProperty('--vw', root.clientWidth + 'px');
   setVw(); addEventListener('resize', setVw);
 
-  // back goes to the page you came from when it is on this site
-  $('#backBtn').addEventListener('click', e => {
-    try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
-  });
+  // back always goes to the project board on the truck (plain link in the page)
 
   // project tag under the cursor for previous and next
   const tip = $('#tip'), tipK = $('.tip__k', tip), tipT = $('.tip__t', tip), tipS = $('.tip__s', tip);
@@ -46,6 +43,9 @@
     else if (!v.paused) v.pause();
   }), { rootMargin: '150px 0px' });
   $$('video[data-auto]').forEach(v => vio.observe(v));
+  // fetch the start of each film a screen before it arrives, so it plays without waiting
+  const pre = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const v = e.target; if (v.dataset.src && !v.src) { v.preload = 'auto'; v.src = v.dataset.src; } pre.unobserve(v); } }), { rootMargin: '900px 0px' });
+  $$('video[data-auto]').forEach(v => pre.observe(v));
 
   /* ---------- films with sound: play at 75% when you reach them, fade out as you scroll away ---------- */
   const MAXV = 0.75;
@@ -137,12 +137,17 @@
     const load = () => {
       if (loaded) return; loaded = true;
       const s = document.createElement('script'); s.type = 'module'; s.src = 'js/vendor/model-viewer.min.js';
-      s.onload = () => customElements.whenDefined('model-viewer').then(() => { const MV = customElements.get('model-viewer'); MV.meshoptDecoderLocation = 'js/vendor/meshopt_decoder.js'; });
+      s.onload = () => customElements.whenDefined('model-viewer').then(() => {
+        const MV = customElements.get('model-viewer');
+        MV.meshoptDecoderLocation = 'js/vendor/meshopt_decoder.js'; MV.dracoDecoderLocation = 'js/vendor/draco/';
+        // decoders are set before any model asks for them, then the models start loading
+        m3d.forEach(m => { const mv = $('model-viewer', m); if (mv.dataset.src && !mv.getAttribute('src')) mv.setAttribute('src', mv.dataset.src); });
+      });
       document.head.appendChild(s);
     };
     // set the decoder path before any model asks for it
     window.ModelViewerElement = Object.assign(window.ModelViewerElement || {}, { meshoptDecoderLocation: 'js/vendor/meshopt_decoder.js' });
-    const mio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(); mio.disconnect(); } }), { rootMargin: '900px 0px' });
+    const mio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(); mio.disconnect(); } }), { rootMargin: '1400px 0px' });
     m3d.forEach(m => {
       const mv = $('model-viewer', m);
       $$('.m3d__zoom button', m).forEach(b => b.addEventListener('click', () => {
