@@ -247,3 +247,4 @@ ol.chips li::before { counter-increment: c; content: counter(c) "  "; white-spac
   .pres .rv, .hero__t .w > span, .hero__k, .hero__sub, .hero__lede, .hero__meta, .hero__im img, .hero__art::before { transition: none !important; opacity: 1 !important; transform: none !important; }
   .hero__im, .spin img { animation: none; }
 }
+
