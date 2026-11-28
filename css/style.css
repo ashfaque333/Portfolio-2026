@@ -413,8 +413,14 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
 .crate { position: absolute; left: calc(var(--x) * var(--pu)); top: calc(var(--y) * var(--pu)); width: calc(var(--w) * var(--pu)); display: block; transition: transform .25s cubic-bezier(.2,.8,.2,1); -webkit-tap-highlight-color: transparent; }
 .crate img { width: 100%; height: auto; }
 .crate .h { position: absolute; inset: 0; opacity: 0; transition: opacity .2s; }
-.crate:hover, .crate:focus-visible { transform: translateY(calc(-6 * var(--pu))) scale(1.03); outline: none; z-index: 3; }
-.crate:hover .h, .crate:focus-visible .h { opacity: 1; }
+.crate:focus-visible { transform: translateY(calc(-6 * var(--pu))) scale(1.03); outline: none; z-index: 3; }
+.crate:focus-visible .h { opacity: 1; }
+/* the lift only for a real mouse: on phones and tablets a hover state made the first tap only lift the crate, so it took two taps to open */
+@media (hover: hover) and (pointer: fine) {
+  .crate:hover { transform: translateY(calc(-6 * var(--pu))) scale(1.03); z-index: 3; }
+  .crate:hover .h { opacity: 1; }
+}
+.crate:active .h { opacity: 1; }
 
 /* footer */
 .foot { height: calc(810 * var(--pu)); overflow: hidden; background: #0e2a12; }
