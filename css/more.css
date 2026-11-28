@@ -1,0 +1,31 @@
+/* More projects: a clean grid of Behance projects, in the Studio page's paper, browns and Anek Latin Expanded */
+.more { background: #ecd9b6 url(../assets/studio/paper-bg.webp) center top / 100% auto repeat-y; color: #4a2f12; font-family: "Anek Latin", system-ui, sans-serif; font-stretch: 125%; }
+.mp { max-width: 1240px; margin: 0 auto; padding: calc(var(--nav-h, 80px) + clamp(50px, 9vh, 110px)) clamp(18px, 4vw, 56px) clamp(80px, 12vh, 140px); text-align: center; }
+.mp__head { margin-bottom: clamp(36px, 6vh, 70px); }
+.mp__kick { margin: 0; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #8a6446; }
+.mp__h { margin: 12px 0 0; font-weight: 800; font-size: clamp(34px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -.02em; color: #51311c; }
+.mp__lede { max-width: 46ch; margin: 18px auto 0; font-weight: 400; font-size: clamp(16px, 1.25vw, 20px); line-height: 1.5; color: rgba(74, 47, 18, .78); }
+
+.mp__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.2vw, 30px); text-align: left; }
+.mp__c { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 10px 10px 18px; border-radius: 18px; background: rgba(255, 248, 232, .55); box-shadow: 0 0 0 1px rgba(74, 47, 18, .1); color: inherit; text-decoration: none;
+  transition: transform .45s cubic-bezier(.2, .8, .2, 1), box-shadow .45s, background .3s; }
+.mp__c:hover, .mp__c:focus-visible { transform: translateY(-6px); background: rgba(255, 248, 232, .85); box-shadow: 0 0 0 1px rgba(74, 47, 18, .14), 0 22px 44px rgba(74, 47, 18, .16); outline: none; }
+.mp__im { display: block; aspect-ratio: 808 / 632; border-radius: 12px; overflow: hidden; margin-bottom: 12px; background: #d9c39c; }
+.mp__im img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.mp__c:hover .mp__im img { transform: scale(1.04); }
+.mp__k, .mp__t, .mp__go { padding: 0 6px; }
+.mp__k { font-weight: 600; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: #8a6446; }
+.mp__t { font-weight: 800; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.15; color: #51311c; }
+.mp__go { margin-top: auto; padding-top: 12px; font-weight: 600; font-size: 13px; color: #4a2f12; opacity: .7; transition: opacity .3s; }
+.mp__go i { font-style: normal; display: inline-block; transition: transform .3s; }
+.mp__c:hover .mp__go { opacity: 1; } .mp__c:hover .mp__go i { transform: translate(3px, -3px); }
+
+.mp__all { margin: clamp(44px, 7vh, 80px) 0 0; }
+.mp__all a { display: inline-block; padding: 14px 30px; border-radius: 999px; background: #4a2f12; color: #fbe9bd; font-weight: 600; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; transition: transform .3s, background .3s; }
+.mp__all a:hover, .mp__all a:focus-visible { transform: translateY(-3px); background: #6b3f1f; }
+
+.js .more .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s cubic-bezier(.2, .8, .2, 1), transform .8s cubic-bezier(.2, .8, .2, 1); transition-delay: var(--d, 0s); }
+.js .more .rv.in { opacity: 1; transform: none; }
+@media (max-width: 900px) { .mp__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .mp__grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .js .more .rv { opacity: 1; transform: none; transition: none; } .mp__c, .mp__im img { transition: none; } }
