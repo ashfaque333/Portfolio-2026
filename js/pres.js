@@ -58,6 +58,7 @@
       dlg.close(); cur = null;
       document.documentElement.classList.remove('pres-lock');
       lb.hidden = true;
+      dlg.querySelectorAll('.pz video').forEach(v => v.pause());
       arts.forEach(a => { a.hidden = true; a.classList.remove('go'); });
       toTop();
     }, reduce ? 0 : 600);
@@ -97,6 +98,13 @@
     if (e.target.closest('.pzlb')) lb.hidden = true;
   });
   dlg.addEventListener('cancel', e => { e.preventDefault(); if (!lb.hidden) lb.hidden = true; else close(); });
+
+  // stop motion and other films: play only while on screen
+  const vio = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && dlg.open) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+  }), { root: sc, threshold: 0.25 });
+  dlg.querySelectorAll('.pz video').forEach(v => vio.observe(v));
 
   // apart / together slider
   dlg.querySelectorAll('.cmp').forEach(c => {

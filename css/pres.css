@@ -95,6 +95,8 @@ html.pres-lock, html.pres-lock body { overflow: hidden; }
 .spin img { animation: pzturn 16s ease-in-out infinite; }
 @keyframes pzturn { 50% { transform: rotate(6deg) scale(1.03); } }
 
+.vid video { display: block; width: 100%; height: auto; border-radius: 12px; background: #d9c39c; }
+
 /* polaroids */
 .row--pol { gap: clamp(14px, 2vw, 30px); padding: 10px 0 20px; }
 .pol { background: #fffaf0; padding: 8px 8px 0; border-radius: 3px; box-shadow: 0 12px 28px rgba(74, 47, 18, .16); }
