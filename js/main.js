@@ -226,6 +226,20 @@
     addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
   }
 
+  /* ---- 5b. the crates on the truck open on the first touch (iPhone and iPad Safari otherwise treat the first tap as a hover) ---- */
+  document.querySelectorAll('.crate').forEach(c => {
+    let x0 = 0, y0 = 0, t0 = 0, id = null;
+    c.addEventListener('pointerdown', e => { if (e.pointerType !== 'touch') return; id = e.pointerId; x0 = e.clientX; y0 = e.clientY; t0 = performance.now(); }, { passive: true });
+    c.addEventListener('pointercancel', () => { id = null; }, { passive: true });
+    c.addEventListener('pointerup', e => {
+      if (e.pointerType !== 'touch' || e.pointerId !== id) return; id = null;
+      if (Math.hypot(e.clientX - x0, e.clientY - y0) > 10 || performance.now() - t0 > 700) return;   // a scroll or a long press, not a tap
+      e.preventDefault();
+      if (c.target === '_blank') window.open(c.href, '_blank', 'noopener'); else location.href = c.href;
+    });
+    c.addEventListener('click', e => { if (e.pointerType === 'touch' || (e.detail && performance.now() - t0 < 900 && t0)) e.preventDefault(); });   // the tap was already handled
+  });
+
   /* ---- 6b. in-page links (Projects, Contact, Back to top...) glide there quickly instead of jumping ---- */
   if (!reduce) {
     const norm = p => p.replace(/index\.html$/, '').replace(/\/$/, '');
