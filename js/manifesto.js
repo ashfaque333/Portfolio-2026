@@ -7,7 +7,7 @@
   setVw(); addEventListener('resize', setVw);
 
   // opened from All Projects? then Back returns there
-  try { if (sessionStorage.getItem('from') === 'all') { const b = $('#backBtn'); if (b) b.href = 'more.html'; const e = $('#endAll'); if (e) e.href = 'more.html'; } } catch (e) {}
+  try { if (sessionStorage.getItem('from') === 'all') { const b = $('#backBtn'); if (b) b.href = 'projects.html'; const e = $('#endAll'); if (e) e.href = 'projects.html'; } } catch (e) {}
 
   // project tag under the cursor for previous and next
   const tip = $('#tip'), tk = $('.tip__k', tip), tt = $('.tip__t', tip), ts = $('.tip__s', tip);

@@ -16,6 +16,16 @@
       "source": "/naddus",
       "destination": "/naddusfriedchicken",
       "permanent": true
+    },
+    {
+      "source": "/more",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/more.html",
+      "destination": "/projects",
+      "permanent": true
     }
   ]
 }
