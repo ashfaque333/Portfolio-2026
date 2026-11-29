@@ -273,5 +273,6 @@
   <script src="js/intro.js" defer></script>
   <script src="js/main.js" defer></script>
 <script>/* projects opened from here go Back to the truck board */(function(){var f=function(){try{sessionStorage.removeItem('from')}catch(e){}};f();addEventListener('pageshow',f)})()</script>
+<script>/* the logo page's Back returns to the same spot on the truck */(function(){try{document.querySelectorAll('a.crate').forEach(function(a){a.addEventListener('click',function(){sessionStorage.setItem('truckY',String(scrollY))})});var y=sessionStorage.getItem('truckY');if(sessionStorage.getItem('truckBack')&&y!==null){sessionStorage.removeItem('truckBack');var go=function(){scrollTo(0,+y)};addEventListener('load',function(){go();requestAnimationFrame(go);setTimeout(go,300)});go()}}catch(e){}})()</script>
 </body>
 </html>

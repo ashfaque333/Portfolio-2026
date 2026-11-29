@@ -2,6 +2,14 @@
 (() => {
   if (!document.documentElement.classList.contains('via-truck')) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Back: return to the exact spot on the truck
+  const tb = document.querySelector('.tback');
+  if (tb) tb.addEventListener('click', e => {
+    e.preventDefault();
+    try { sessionStorage.setItem('truckBack', '1'); } catch (er) {}
+    let fromHome = false; try { const r = new URL(document.referrer); fromHome = r.origin === location.origin && /^\/(index(\.html)?)?$/.test(r.pathname); } catch (er) {}
+    if (fromHome && history.length > 1) { const lf = history.state && history.state.lf; history.go(lf ? -2 : -1); } else location.href = 'index.html';
+  });
   const nav = document.getElementById('nav'), toggle = document.querySelector('.nav__toggle');
   if (toggle && nav) {
     const set = open => { nav.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
