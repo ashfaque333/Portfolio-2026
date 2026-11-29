@@ -1,0 +1,57 @@
+:root { --red: #3f2d21; --yel: #c38b4c; --paper: #f3ede2; --ink: #141211; --mut: rgba(20,18,17,.58);
+  --vw: 100vw; --u: calc(min(var(--vw), 5120px) / 1440); --nav-h: calc(80 * var(--u)); --f: "Anek Latin", system-ui, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #ecd9b6; color: #4a2f12; font: 400 16px/1.5 var(--f); -webkit-font-smoothing: antialiased; }
+img, video { display: block; max-width: 100%; height: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- dashboard nav: Ashfaque's Figma bar on a 1440 grid, so the red side bars are the two ends of the screen ---------- */
+.dash { position: fixed; inset: 0 0 auto; z-index: 60; height: var(--nav-h); background: #5a3d29; box-shadow: 0 8px 26px rgba(0,0,0,.35); }
+.dash__canvas { position: relative; margin: 0 auto; width: calc(1440 * var(--u)); height: 100%; }
+.dash__bg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.dn, .dtv { position: absolute; display: block; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(var(--w) * var(--u)); -webkit-tap-highlight-color: transparent; }
+.dn img, .dtv img { width: 100%; height: auto; max-width: none; }
+.dn .h, .dn .p, .dtv .h, .dtv .p { position: absolute; inset: 0; opacity: 0; }
+.dtv img { transition: opacity .35s ease; }
+.dtv:active img { transition: none; }
+@media (hover: hover) {
+  .dn:hover .h, .dtv:hover .h { opacity: 1; }
+  .dn:hover > img:not(.h):not(.p) { opacity: 0; }   /* the TV body stays; only its screen fades to HOME */
+}
+.dn:active .p, .dtv:active .p { opacity: 1; }
+.dn:active .h, .dtv:active .h { opacity: 0; }
+.dn:active > img:not(.h):not(.p) { opacity: 0; }
+.dn:focus-visible, .dtv:focus-visible { outline: 2px solid var(--yel); outline-offset: 2px; border-radius: 6px; }
+.dn--icon { display: none; }
+/* tablet and phone: Back, the TV in the middle, previous and next on the right */
+@media (max-width: 1024px) {
+  :root { --nav-h: 64px; }
+  .dash__canvas { width: 100%; }
+  .dn, .dtv { top: 50%; translate: 0 -50%; left: auto; }
+  .dn--studio, .dn--full { display: none; }
+  .dn--icon { display: block; }
+  #backBtn { left: 12px; width: 108px; }
+  .dn--iprev { right: 64px; width: 48px; } .dn--inext { right: 12px; width: 48px; }
+  .dtv { left: 50%; width: 58px; translate: -50% -50%; }
+}
+/* project preview tag under the cursor: rice white card, red frame, turmeric offset shadow, a pointer up to the cursor */
+.tip { position: fixed; z-index: 70; left: 0; top: 0; pointer-events: none; display: grid; justify-items: center; gap: 2px; min-width: 170px; padding: 9px 16px 10px; border: 2px solid var(--red); border-radius: 10px; background: var(--paper); color: var(--ink); text-align: center; white-space: nowrap;
+  box-shadow: 4px 4px 0 var(--yel), 0 10px 24px rgba(0,0,0,.35); opacity: 0; transform: translate(-50%, 28px) scale(.94); transform-origin: 50% 0; transition: opacity .18s, transform .22s cubic-bezier(.2,.9,.3,1.3); }
+.tip::before { content: ""; position: absolute; left: 50%; top: -8px; width: 12px; height: 12px; background: var(--paper); border: 2px solid var(--red); border-right: 0; border-bottom: 0; transform: translateX(-50%) rotate(45deg); border-radius: 2px 0 0 0; }
+.tip.on { opacity: 1; transform: translate(-50%, 36px) scale(1); }
+.tip--l { box-shadow: -4px 4px 0 var(--yel), 0 10px 24px rgba(0,0,0,.35); }   /* tag for the button left of the TV casts its shadow left, like the button */
+.tip__k { font-stretch: 125%; font-weight: 800; font-size: 10px; letter-spacing: normal; text-transform: uppercase; color: var(--red); }
+.tip__t { font-stretch: 112%; font-weight: 700; font-size: 15px; line-height: 1.2; }
+.tip__s { font-size: 12px; color: var(--mut); }
+
+
+/* ---------- the studio presentation, opened up as a full page ---------- */
+.pres--page { position: static; width: auto; height: auto; overflow: visible; display: block; padding-top: var(--nav-h); }
+.pres--page .pres__panel { position: relative; left: auto; top: auto; translate: none; transform: none; opacity: 1; width: 100%; height: auto; border-radius: 0; box-shadow: none; overflow: visible; }
+.pres--page .pres__sc { position: static; overflow: visible; }
+.pres--page .pres__bar { position: fixed; top: var(--nav-h); left: 0; right: 0; z-index: 50; }
+.pres--page .pzlb { position: fixed; z-index: 80; }
+.kend { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 22px; }
+.kend .nx__back { text-decoration: none; display: inline-block; }
+.kend .nx__back { margin-top: 0; }
