@@ -11,8 +11,55 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Anek+Devanagari:wdth,wght@125,400..800&family=Anek+Malayalam:wdth,wght@125,400..800&display=swap">
   <link rel="stylesheet" href="css/logofolio.css">
+  <link rel="stylesheet" href="css/lf-truck.css">
+  <script>/* opened from the truck: show the truck nav */if(/[?&]via=truck\b/.test(location.search))document.documentElement.classList.add("via-truck")</script>
 </head>
 <body id="top">
+<header class="nav" id="nav">
+    <div class="nav__canvas">
+      <img class="nav__bg" src="assets/nav/bar-bg.webp" alt="" decoding="async">
+      <div class="fringe" aria-hidden="true"></div>
+      <!-- fringe + tassels hanging from the bar: their tops stay fixed and the lower part swings when the cursor / a finger runs through them -->
+      <span class="tassel" style="--x:3" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:144" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:285" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:426" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:567" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:708" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:849" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:990" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1131" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1272" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+      <span class="tassel" style="--x:1413" aria-hidden="true"><i class="tk"><img src="assets/nav/tassel-knob.webp" alt="" width="23" height="8"></i><i class="ts"><img src="assets/nav/tassel-skirt.webp" alt="" width="23" height="31"></i></span>
+
+      <a class="nav__item cv" href="assets/CV_Ashfaque_Salahudeen.pdf" target="_blank" rel="noopener" style="--x:28;--y:9;--w:196" aria-label="CV box — open my CV">
+        <img class="cv__closed" src="assets/nav/cv-closed.webp" alt="" decoding="async">
+        <img fetchpriority="low" class="cv__open" src="assets/nav/cv-open.webp" alt="" decoding="async">
+        <img fetchpriority="low" class="cv__pressed" src="assets/nav/cv-pressed.webp" alt="" decoding="async">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span></button>
+
+      <nav class="nav__links" id="navlinks" aria-label="Primary">
+        <a class="nav__item nbtn" href="about.html"    style="--x:275;--y:19;--w:140"><img src="assets/nav/about.webp"    alt="About me"><img fetchpriority="low" class="h" src="assets/nav/about-hover.webp"    alt=""><img fetchpriority="low" class="p" src="assets/nav/about-pressed.webp"    alt=""></a>
+        <a class="nav__item nbtn" href="projects.html" style="--x:466;--y:19;--w:140"><img src="assets/nav/projects.webp" alt="Projects"><img fetchpriority="low" class="h" src="assets/nav/projects-hover.webp" alt=""><img fetchpriority="low" class="p" src="assets/nav/projects-pressed.webp" alt=""></a>
+        <a class="nav__item nbtn" href="studio.html"  style="--x:836;--y:19;--w:140"><img src="assets/nav/studio.webp"   alt="My studio"><img fetchpriority="low" class="h" src="assets/nav/studio-hover.webp"   alt=""><img fetchpriority="low" class="p" src="assets/nav/studio-pressed.webp"   alt=""></a>
+        <a class="nav__item nbtn" href="index.html#contact" style="--x:1026;--y:19;--w:140"><img src="assets/nav/contact.webp"  alt="Contact"><img fetchpriority="low" class="h" src="assets/nav/contact-hover.webp"  alt=""><img fetchpriority="low" class="p" src="assets/nav/contact-pressed.webp"  alt=""></a>
+      </nav>
+
+      <img class="nav__item nimbu" src="assets/nav/nimbu-2.webp" alt="" style="--x:614;--y:-10;--w:65" aria-hidden="true">
+      <img class="nav__item nimbu" src="assets/nav/nimbu-1.webp" alt="" style="--x:761;--y:-10;--w:65" aria-hidden="true">
+
+      <a class="nav__item ntv" href="index.html#top" style="--x:676;--y:1;--w:88" aria-label="Home">
+        <img src="assets/nav/tv.webp" alt=""><img fetchpriority="low" class="h" src="assets/nav/tv-hover.webp" alt=""><img fetchpriority="low" class="p" src="assets/nav/tv-pressed.webp" alt="">
+      </a>
+
+      <div class="nav__item mirror" style="--x:1186;--y:1;--w:233" tabindex="0" role="img" aria-label="You don't need this, you look amazing!">
+        <img src="assets/nav/mirror.webp" alt="">
+        <img class="mirror__text" src="assets/nav/mirror-text.webp" alt="">
+      </div>
+    </div>
+  </header>
 <header class="dash" id="dash"><div class="dash__canvas">
     <img class="dash__bg" src="assets/projects/logofolio/nav/lf-bar.webp" alt="">
     <a class="dn" id="backBtn" href="index.html#projects-board" style="--x:43;--y:19;--w:146" aria-label="Back"><img src="assets/projects/logofolio/nav/lf-back.webp" alt=""><img class="h" src="assets/projects/logofolio/nav/lf-back-hover.webp" alt=""><img class="p" src="assets/projects/logofolio/nav/lf-back-pressed.webp" alt=""></a>
@@ -25,6 +72,7 @@
   </div></header>
 <div class="tip" id="tip" aria-hidden="true"><span class="tip__k"></span><span class="tip__t"></span><span class="tip__s"></span></div>
 <main class="lf">
+  <a class="tback" href="index.html#projects-board"><span aria-hidden="true">&larr;</span> Back</a>
   <section class="intro"><p class="intro__k rv">2023 to 2026</p><h1 class="intro__t rv">Logos, Type <span>&amp;</span> Marks</h1>
     <p class="intro__p rv">Twelve marks made over four years: festival wordmarks, institutional identities, a café, a Hindi Metallica and my own lettermark. Pick one to open its story.</p></section>
   <ul class="lgs"><li class="rv" style="--d:0.00s"><button type="button" class="lg" data-open="coe" style="--c:#0f3d24" aria-label="Open CoE HWCM"><span class="lg__n">01</span><span class="lg__m"><img src="assets/projects/logofolio/m/coe.webp" alt="" width="193" height="240" loading="lazy"></span><span class="lg__t">CoE HWCM</span><span class="lg__s">Lettermark · 2026</span></button></li><li class="rv" style="--d:0.06s"><button type="button" class="lg" data-open="spirit" style="--c:#0b3df0" aria-label="Open Spirit 25"><span class="lg__n">02</span><span class="lg__m"><img src="assets/projects/logofolio/m/spirit.webp" alt="" width="570" height="56" loading="lazy"></span><span class="lg__t">Spirit 25</span><span class="lg__s">Wordmark · 2025</span></button></li><li class="rv" style="--d:0.12s"><button type="button" class="lg" data-open="metallica" style="--c:#b8261a" aria-label="Open Metallica in Hindi"><span class="lg__n">03</span><span class="lg__m"><img src="assets/projects/logofolio/m/metallica.webp" alt="" width="563" height="240" loading="lazy"></span><span class="lg__t">Metallica in Hindi</span><span class="lg__s">Transliteration · 2023</span></button></li><li class="rv" style="--d:0.18s"><button type="button" class="lg" data-open="bis" style="--c:#1d4d9c" aria-label="Open BIS@80"><span class="lg__n">04</span><span class="lg__m"><img src="assets/projects/logofolio/m/bis.webp" alt="" width="900" height="202" loading="lazy"></span><span class="lg__t">BIS@80</span><span class="lg__s">Identity · 2026</span></button></li><li class="rv" style="--d:0.00s"><button type="button" class="lg" data-open="priyadarshini" style="--c:#a5163c" aria-label="Open Priyadarshini"><span class="lg__n">05</span><span class="lg__m"><img src="assets/projects/logofolio/m/priyadarshini.webp" alt="" width="767" height="240" loading="lazy"></span><span class="lg__t">Priyadarshini</span><span class="lg__s">Logo · 2026</span></button></li><li class="rv" style="--d:0.06s"><button type="button" class="lg" data-open="typoday" style="--c:#3f9d3c" aria-label="Open Typoday 2026"><span class="lg__n">06</span><span class="lg__m"><img src="assets/projects/logofolio/m/typoday.webp" alt="" width="219" height="240" loading="lazy"></span><span class="lg__t">Typoday 2026</span><span class="lg__s">Wordmark · 2026</span></button></li><li class="rv" style="--d:0.12s"><button type="button" class="lg" data-open="nfc" style="--c:#6a2c84" aria-label="Open Naddu&#x27;s Fried Chicken"><span class="lg__n">07</span><span class="lg__m"><img src="assets/projects/logofolio/m/nfc.webp" alt="" width="174" height="240" loading="lazy"></span><span class="lg__t">Naddu&#x27;s Fried Chicken</span><span class="lg__s">Custom Type · 2024</span></button></li><li class="rv" style="--d:0.18s"><button type="button" class="lg" data-open="kaladhara" style="--c:#c8891a" aria-label="Open Kala Dhara"><span class="lg__n">08</span><span class="lg__m"><img src="assets/projects/logofolio/m/kaladhara.webp" alt="" width="198" height="240" loading="lazy"></span><span class="lg__t">Kala Dhara</span><span class="lg__s">Lettermark · 2025</span></button></li><li class="rv" style="--d:0.00s"><button type="button" class="lg" data-open="galatta" style="--c:#d0782a" aria-label="Open Galatta 2024"><span class="lg__n">09</span><span class="lg__m"><img src="assets/projects/logofolio/m/galatta.webp" alt="" width="458" height="116" loading="lazy"></span><span class="lg__t">Galatta 2024</span><span class="lg__s">Wordmark · 2024</span></button></li><li class="rv" style="--d:0.06s"><button type="button" class="lg" data-open="ishanya" style="--c:#c9b400" aria-label="Open Ishanya 26"><span class="lg__n">10</span><span class="lg__m"><img src="assets/projects/logofolio/m/ishanya.webp" alt="" width="501" height="94" loading="lazy"></span><span class="lg__t">Ishanya 26</span><span class="lg__s">Wordmark · 2026</span></button></li><li class="rv" style="--d:0.12s"><button type="button" class="lg" data-open="chaidwar" style="--c:#0f653d" aria-label="Open Chaidwar"><span class="lg__n">11</span><span class="lg__m"><img src="assets/projects/logofolio/m/chaidwar.webp" alt="" width="900" height="207" loading="lazy"></span><span class="lg__t">Chaidwar</span><span class="lg__s">Wordmark · 2025</span></button></li><li class="rv" style="--d:0.18s"><button type="button" class="lg" data-open="faque" style="--c:#0029cb" aria-label="Open faque.it"><span class="lg__n">12</span><span class="lg__m"><img src="assets/projects/logofolio/m/faque.webp" alt="" width="216" height="240" loading="lazy"></span><span class="lg__t">faque.it</span><span class="lg__s">Lettermark · 2026</span></button></li></ul>
@@ -54,5 +102,6 @@
   <div class="lb" id="lb" hidden><img alt=""></div>
 </dialog>
 <script src="js/logofolio.js" defer></script>
+<script src="js/lf-truck.js" defer></script>
 </body>
 </html>

@@ -37,7 +37,7 @@
     if (location.hash !== '#' + k) { history.pushState({ lf: k }, '', '#' + k); pushed = true; }
   };
   const finish = () => { pop.classList.remove('on'); lb.hidden = true; closing = setTimeout(() => { pop.close(); cur = null; root.classList.remove('pop-lock'); showMark('faque'); }, reduce ? 0 : 450); };
-  const close = () => { if (!cur) return; if (pushed && history.state && history.state.lf) { pushed = false; history.back(); } else { history.replaceState(null, '', location.pathname); finish(); } };
+  const close = () => { if (!cur) return; if (pushed && history.state && history.state.lf) { pushed = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); finish(); } };
   const step = d => {
     const k = keys[(keys.indexOf(cur) + d + keys.length) % keys.length];
     sc.classList.add('swap'); sc.style.opacity = 0;
