@@ -121,3 +121,9 @@
 @font-face { font-family: "Anybody"; font-style: normal; font-display: swap; font-weight: 100 900; font-stretch: 50% 150%; src: url(../fonts/anybody/anybody-latin-standard-normal.woff2) format("woff2-variations"), url(../fonts/anybody/anybody-latin-standard-normal.woff2) format("woff2"); }
 @font-face { font-family: "Space Mono"; font-style: normal; font-display: swap; font-weight: 400; src: url(../fonts/space-mono/space-mono-latin-400-normal.woff2) format("woff2"); }
 @font-face { font-family: "Space Mono"; font-style: normal; font-display: swap; font-weight: 700; src: url(../fonts/space-mono/space-mono-latin-700-normal.woff2) format("woff2"); }
+
+/* Epilogue (SIL Open Font License), Ishanya 26 body type */
+@font-face { font-family: "Epilogue"; src: url(../fonts/epilogue/epilogue-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url(../fonts/epilogue/epilogue-medium.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url(../fonts/epilogue/epilogue-semibold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url(../fonts/epilogue/epilogue-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
