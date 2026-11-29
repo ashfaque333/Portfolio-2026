@@ -238,7 +238,8 @@ main { padding-top: var(--nav-h); }
 .cb { text-align: center; }
 .cb p { margin: 18px auto 0; max-width: 46ch; font-size: 16px; line-height: 1.75; text-wrap: balance; }
 .cb--heads p { font-size: 19px; }
-.cgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 64px 56px; align-items: start; }
+.cgrid { display: flex; flex-wrap: wrap; justify-content: center; gap: 64px 56px; align-items: flex-start; }
+.cgrid > .cb { flex: 0 1 calc((100% - 112px) / 3); min-width: 260px; }
 .ack { font-size: 15px; }
 .end { margin-top: clamp(80px, 10vw, 140px); text-align: center; }
 /* THE END fills with brand colours as it scrolls into view */
@@ -291,3 +292,19 @@ main { padding-top: var(--nav-h); }
 .lk figcaption { margin: 22px auto 0; max-width: 46ch; font-size: 15px; line-height: 1.6; }
 .lk figcaption b { display: block; margin-bottom: 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 @media (max-width: 560px) { .lockups--split img:last-child { max-width: none; } }
+/* multiplied art: reveal the image itself, so the blend never sits in a faded group (no white box while it rises) */
+.js .rv.mul, .js .els > .rv { opacity: 1; transform: none; transition: none; }
+.js .rv.mul img, .js .els > .rv .el img { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+.js .rv.mul.in img, .js .els > .rv.in .el img { opacity: 1; transform: none; }
+.js .els > .rv > :not(.el) { opacity: 0; transition: opacity .8s ease .15s; } .js .els > .rv.in > :not(.el) { opacity: 1; }
+
+/* both wordmark images share one height: columns sized by each image's shape */
+.duo--eq { grid-template-columns: 1.35fr 1.048fr; }
+.cert1 { max-width: 720px; margin-inline: auto; } .cert1 img { width: 100%; }
+@media (max-width: 760px) { .duo--eq { grid-template-columns: 1fr; } .cgrid > .cb { flex-basis: 100%; } }
+/* stickers: one piece from each sheet */
+.sts { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.4vw, 30px); max-width: 1000px; margin-inline: auto; }
+.sts img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.sts .st--w { grid-column: span 2; aspect-ratio: auto; height: 100%; }
+@media (max-width: 560px) { .sts { grid-template-columns: 1fr 1fr; } .sts .st--w { grid-column: 1 / -1; height: auto; aspect-ratio: 2.06; } }
+.h3 + .lockups { margin-top: clamp(40px, 5vw, 72px); }

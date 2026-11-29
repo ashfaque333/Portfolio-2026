@@ -36,7 +36,7 @@
 
   /* THE END fills with colour as it scrolls up the screen */
   const theEnd = $('.theend');
-  const paintEnd = () => { if (!theEnd) return; const r = theEnd.getBoundingClientRect(), h = innerHeight; theEnd.style.setProperty('--f', reduce ? 1 : Math.max(0, Math.min(1, (h * 0.92 - r.top) / (h * 0.4))).toFixed(3)); };
+  const paintEnd = () => { if (!theEnd) return; const r = theEnd.getBoundingClientRect(), h = innerHeight; theEnd.style.setProperty('--f', reduce ? 1 : (() => { const a = h * 0.95 - r.top, left = Math.max(0, document.documentElement.scrollHeight - h - scrollY); return a <= 0 ? 0 : Math.min(1, Math.max(a / (a + left), a / (h * 0.45))); })().toFixed(3)); };
   addEventListener('scroll', paintEnd, { passive: true }); addEventListener('resize', paintEnd); paintEnd();
 
   /* project tags under the cursor */
