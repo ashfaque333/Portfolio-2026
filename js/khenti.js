@@ -39,6 +39,7 @@
   });
 
   // smooth wheel glide, like the rest of the site
+  let glide = y => scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
   if (!reduce && matchMedia('(pointer: fine)').matches) {
     let target = scrollY, mid = scrollY, pos = scrollY, raf = 0, last = 0; const TAU = 200;
     const tick = t => { const dt = Math.min(64, t - (last || t)); last = t; const k = 1 - Math.exp(-dt / TAU); mid += (target - mid) * k; pos += (mid - pos) * k;
@@ -48,7 +49,9 @@
       const dy = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
       target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, target + dy)); if (!raf) raf = requestAnimationFrame(tick); }, { passive: false });
     ['keydown', 'mousedown', 'touchstart'].forEach(ev => addEventListener(ev, () => { if (raf) { cancelAnimationFrame(raf); raf = 0; } }, { passive: true }));
+    glide = y => { if (!raf) { pos = mid = scrollY; last = 0; } target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, y)); if (!raf) raf = requestAnimationFrame(tick); };
   }
+  const top = $('#toTop'); if (top) top.addEventListener('click', e => { e.preventDefault(); glide(0); });
 
   // Back goes where the visitor came from
   try { if (sessionStorage.getItem('from') === 'all') { const b = $('#backBtn'); if (b) b.href = 'projects.html'; } } catch (e) {}
