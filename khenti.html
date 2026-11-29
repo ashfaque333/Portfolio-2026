@@ -56,5 +56,7 @@
   <div class="pzlb" hidden><img alt=""><button type="button" class="pres__x pzlb__x" aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 </main>
 <script src="js/khenti.js" defer></script>
+<script>/* a project that lives on Behance opens in a new tab; this tab moves on to All Projects, so coming back does not land on the page just left */
+document.querySelectorAll('.dash a[target="_blank"]').forEach(function(a){a.addEventListener('click',function(){setTimeout(function(){try{sessionStorage.setItem('from','all')}catch(e){}location.href='projects.html'},200)})});</script>
 </body>
 </html>

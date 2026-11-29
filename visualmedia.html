@@ -339,5 +339,7 @@ function up(){if(!drag)return;v=drag.vx*.9;drag=null;t.classList.remove('is-drag
 document.querySelectorAll('.smp__b').forEach(function(b){b.addEventListener('click',function(){v+=b.dataset.d*28})});
 t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')v+=20;if(e.key==='ArrowLeft')v-=20});
 requestAnimationFrame(loop);var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.05});document.querySelectorAll('.chc .rv, .smp.rv').forEach(function(el){ro.observe(el)})})();</script>
+<script>/* a project that lives on Behance opens in a new tab; this tab moves on to All Projects, so coming back does not land on the page just left */
+document.querySelectorAll('.dash a[target="_blank"]').forEach(function(a){a.addEventListener('click',function(){setTimeout(function(){try{sessionStorage.setItem('from','all')}catch(e){}location.href='projects.html'},200)})});</script>
 </body>
 </html>
