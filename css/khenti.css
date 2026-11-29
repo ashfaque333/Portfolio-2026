@@ -55,3 +55,4 @@ img, video { display: block; max-width: 100%; height: auto; }
 .kend { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 22px; }
 .kend .nx__back { text-decoration: none; display: inline-block; }
 .kend .nx__back { margin-top: 0; }
+html { scroll-behavior: smooth; }

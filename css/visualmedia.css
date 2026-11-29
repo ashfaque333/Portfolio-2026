@@ -151,3 +151,33 @@ img, video { display: block; max-width: 100%; height: auto; }
 .more { display: flex; justify-content: center; padding: 0 20px clamp(40px, 6vw, 80px); background: #fff; }
 .btn--more { background: var(--br); color: var(--paper); border-color: var(--br2); }
 .btn--more:hover { background: #4a2f1d; color: #fff; }
+
+/* ---------- chapter 06: Social Media Posts, built like the Figma chapter cards ---------- */
+.chc { background: #fff; color: var(--tx); text-align: center; }
+.chc__band { position: relative; overflow: hidden; background: var(--br); aspect-ratio: 1867 / 550; display: grid; place-items: center; }
+.chc__n { position: absolute; left: 50%; top: 50%; translate: -50% -50%; font-stretch: 125%; font-weight: 600; font-size: clamp(120px, 34vw, 640px); line-height: 1; color: #3f2d21; letter-spacing: -.02em; pointer-events: none; }
+.chc__t { position: relative; margin: 0; font-stretch: 125%; font-weight: 500; font-size: clamp(18px, 2.4vw, 44px); letter-spacing: .02em; text-transform: uppercase; color: #dcd1ce; }
+.chc__body { padding: clamp(36px, 5vw, 90px) clamp(20px, 12vw, 260px) clamp(24px, 3vw, 50px); }
+.chc__tags { margin: 0 0 clamp(30px, 4vw, 70px); font-stretch: 112%; font-size: clamp(12px, 1.05vw, 18px); color: #b5a49a; }
+.chc__h { margin: 0; font-stretch: 125%; font-weight: 700; font-size: clamp(13px, 1.15vw, 20px); letter-spacing: .03em; text-transform: uppercase; color: var(--tx); }
+.chc__p { max-width: 74ch; margin: 18px auto 0; font-size: clamp(12px, .95vw, 16px); line-height: 1.55; color: #3b2a1e; }
+.chc__p b { font-weight: 700; }
+/* the posts: a strip that drifts sideways */
+.smp { background: #fff; padding: clamp(10px, 2vw, 30px) 0 clamp(50px, 6vw, 100px); }
+.smp__track { overflow-x: auto; overflow-y: hidden; display: flex; scrollbar-width: none; cursor: grab; outline: none; -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.smp__track::-webkit-scrollbar { display: none; }
+.smp__track.is-drag { cursor: grabbing; }
+.smp__list { display: flex; align-items: center; gap: clamp(14px, 1.6vw, 26px); margin: 0; padding: 18px clamp(7px, .8vw, 13px); list-style: none; flex: none; }
+.smp__list li { flex: none; height: clamp(300px, 28vw, 440px); }
+.smp__list li:nth-child(odd) { translate: 0 -10px; } .smp__list li:nth-child(even) { translate: 0 10px; }
+.smp__list img { height: 100%; width: auto; max-width: none; border-radius: clamp(8px, .8vw, 14px); box-shadow: 0 16px 40px rgba(54,34,20,.2); user-select: none; -webkit-user-drag: none; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+@media (hover: hover) { .smp__list img:hover { transform: scale(1.04) rotate(-1deg); } }
+.smp__ctl { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: clamp(18px, 2vw, 30px); }
+.smp__b { width: 46px; height: 46px; border-radius: 12px; border: 2px solid var(--br2); background: var(--paper); color: var(--tx); font: 700 20px/1 var(--f); cursor: pointer; transition: transform .15s, box-shadow .15s; }
+.smp__b:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--br2); }
+.smp__b:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--br2); }
+.smp__hint { font-size: 13px; color: #9a8577; }
+@media (max-width: 640px) { .smp__list li { height: 62vw; } .smp__hint { display: none; } }
+/* THE END */
+.fin { background: var(--br); display: grid; place-items: center; padding: clamp(70px, 10vw, 160px) 20px 0; }
+.fin__t { font-stretch: 125%; font-weight: 700; font-size: clamp(44px, 9vw, 150px); line-height: 1; letter-spacing: -.01em; text-transform: uppercase; color: var(--cm); }
