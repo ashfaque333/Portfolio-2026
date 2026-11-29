@@ -331,7 +331,7 @@
 function wrap(){var h=half();if(h<=0)return;if(x>=h)x-=h;else if(x<=0)x+=h;t.scrollLeft=x}
 function loop(){if(vis){if(!drag){if(Math.abs(t.scrollLeft-x)>2)x=t.scrollLeft;x+=(hold||red?0:speed)+v;v*=.94;if(Math.abs(v)<.05)v=0}wrap()}requestAnimationFrame(loop)}
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&x===0)x=1},{threshold:0}).observe(t);
-t.addEventListener('mouseenter',function(){hold=1});t.addEventListener('mouseleave',function(){hold=0});
+
 t.addEventListener('touchstart',function(){hold=1},{passive:true});t.addEventListener('touchend',function(){setTimeout(function(){hold=0},1200)},{passive:true});
 t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;drag={x:e.clientX,s:t.scrollLeft,lx:e.clientX,vx:0};t.classList.add('is-drag');t.setPointerCapture(e.pointerId)});
 t.addEventListener('pointermove',function(e){if(!drag)return;x=drag.s-(e.clientX-drag.x);drag.vx=drag.lx-e.clientX;drag.lx=e.clientX;wrap();drag.s=x+(e.clientX-drag.x)});
