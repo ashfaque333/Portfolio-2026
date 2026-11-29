@@ -132,10 +132,11 @@ html.via-truck .lf { padding-top: calc(var(--nav-h) + 54px); position: relative;
 
 }
 /* back to the truck, just under the bar: a quiet outlined pill */
-.tback { position: absolute; left: clamp(14px, 3vw, 44px); top: calc(var(--nav-h) + 16px); z-index: 4; display: inline-flex; align-items: center; gap: 8px;
+.tback { position: fixed; left: clamp(14px, 3vw, 44px); top: calc(var(--nav-h) + 16px); z-index: 45; display: inline-flex; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); align-items: center; gap: 8px;
   padding: 9px 16px 8px; border: 1.5px solid rgba(244,231,210,.38); border-radius: 999px; background: rgba(58,38,24,.55);
   color: #f4e7d2; font: 600 13px/1 var(--f); font-stretch: 125%; text-decoration: none; transition: background .25s, border-color .25s, transform .2s; }
 .tback:hover { background: #3a2618; border-color: rgba(244,231,210,.7); }
 .tback:active { transform: scale(.96); }
 .tback:focus-visible { outline: 2px solid #d8a75a; outline-offset: 3px; }
 @media (max-width: 900px) { .tback { top: calc(var(--nav-h) + 30px); } }
+html.pop-lock .tback { display: none; }
