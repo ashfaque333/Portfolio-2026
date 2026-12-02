@@ -183,3 +183,10 @@ img, video { display: block; max-width: 100%; height: auto; }
 .fin__t { font-stretch: 125%; font-weight: 700; font-size: clamp(44px, 9vw, 150px); line-height: 1; letter-spacing: -.01em; text-transform: uppercase; color: var(--cm); }
 /* social media posts: Anek Latin Expanded throughout, like the sheets above */
 .chc, .chc__p, .chc__tags, .chc__h, .smp__hint, .smp__b { font-stretch: 125%; }
+/* chapter titles set as live text over the number band (no patch behind them) */
+.cht { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1867 / 550; container-type: inline-size; display: grid; place-items: center; pointer-events: none; z-index: 1; }
+.cht span { font-family: "Anek Latin", sans-serif; font-stretch: 125%; font-weight: 600; font-size: 2.877cqw; line-height: 1; letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; color: #d6d1cc; translate: 0 .27cqw; }
+/* chapter 04 band: number and title at the same size as the other chapters */
+.chc__band { container-type: inline-size; }
+.chc__n { font-size: 46.92cqw; translate: -50% calc(-50% - 1.07cqw); }
+.chc__t { font-family: "Anek Latin", sans-serif; font-stretch: 125%; font-weight: 600; font-size: 2.877cqw; line-height: 1; letter-spacing: .02em; color: #d6d1cc; translate: 0 .27cqw; }
