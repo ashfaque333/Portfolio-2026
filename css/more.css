@@ -29,3 +29,20 @@
 @media (max-width: 900px) { .mp__grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .mp__grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .js .more .rv { opacity: 1; transform: none; transition: none; } .mp__c, .mp__im img { transition: none; } }
+/* skill filter */
+.mp__filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 1180px; margin: 28px auto 0; }
+.mp__chip { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1.5px solid rgba(74, 47, 18, .28); border-radius: 999px; background: rgba(255, 248, 232, .55); font: inherit; font-weight: 600; font-size: 13px; letter-spacing: .03em; color: #51311c; cursor: pointer; transition: background .25s, color .25s, border-color .25s, transform .25s; }
+.mp__chip i { font-style: normal; font-size: 11px; font-weight: 700; min-width: 18px; padding: 2px 6px; border-radius: 999px; background: rgba(74, 47, 18, .1); }
+.mp__chip:hover, .mp__chip:focus-visible { transform: translateY(-2px); border-color: #4a2f12; outline: none; }
+.mp__chip.on { background: #4a2f12; border-color: #4a2f12; color: #fbe9bd; }
+.mp__chip.on i { background: rgba(251, 233, 189, .2); }
+.mp__i.is-out { display: none; }
+.mp__i.is-pop { animation: mpPop .45s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes mpPop { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) { .mp__filter { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; margin-left: -20px; margin-right: -20px; padding: 0 20px 6px; scrollbar-width: none; } .mp__chip { flex: none; } }
+@media (prefers-reduced-motion: reduce) { .mp__i.is-pop { animation: none; } }
+@media (min-width: 1200px) { .mp__filter { max-width: none; margin-left: -40px; margin-right: -40px; } }
+.mp__grid { display: flex; flex-wrap: wrap; justify-content: center; --g: clamp(16px, 2.2vw, 30px); gap: var(--g); }
+.mp__grid > .mp__i { flex: 0 0 calc((100% - 2 * var(--g)) / 3); min-width: 0; }
+@media (max-width: 900px) { .mp__grid > .mp__i { flex-basis: calc((100% - var(--g)) / 2); } }
+@media (max-width: 560px) { .mp__grid > .mp__i { flex-basis: 100%; } }
